@@ -14,9 +14,11 @@ This module follows up on the Meraki-API V0 module adding new functionality inco
 * **Parameters**:
 * * **APIKey**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Meraki API Key 
 * * **OrgID**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Organizational ID
 
 **Get-MerakiOrganizations**
@@ -24,6 +26,7 @@ This module follows up on the Meraki-API V0 module adding new functionality inco
 * **Parameters**:
 * * **APIKey**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Meraki API Key
 
 * **Alias**: GMOrgs
@@ -33,6 +36,7 @@ This module follows up on the Meraki-API V0 module adding new functionality inco
 * **Parameters**:
 * * **OrgId**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Organization ID
 
 * **Alias**: GMOrg
@@ -47,6 +51,7 @@ This module follows up on the Meraki-API V0 module adding new functionality inco
 * **Parameters**:
 * * **networkId**:
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: The ID of the network to retrieve
 
 * **Alias**: GMNets
@@ -55,7 +60,7 @@ This module follows up on the Meraki-API V0 module adding new functionality inco
 * **Description**: Get configuration templates
 * **Parameters**:
 * * **OrgID**: 
-* * * **Type**: String
+* * * **Type**: String=
 * * * **Description**: Organization ID. If omitted will be read from config file.
 
 * **Alias**: GMOrgTemplates
@@ -146,6 +151,7 @@ Filter logs for changes to the Miami network that occurred between 6/1/2020 and 
 * **Parameters**:
 * * **NetworkID**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: The ID of the network to retrieve
 
 * **Alias**: GMNet
@@ -156,6 +162,7 @@ Filter logs for changes to the Miami network that occurred between 6/1/2020 and 
 * **Parameters**:
 * * **id**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Accepts value from pipeline**: True
 * * * **Accepts value from pipeline by property name**: True
 * * * **Description**: Network ID
@@ -256,6 +263,7 @@ Get devices in a specific network
 * **Parameters**:
 * * **id**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Accepts value from pipline**: True
 * * * **Accepts value from pipeline by property name**: True
 * * * **Description**: Network ID.
@@ -269,9 +277,11 @@ Get devices in a specific network
 * **Parameters**:
 * * **NetworkId**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Network ID to retrieve the device from
 * * **serial**:
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Serial number of the device.
 
 * **Alias**: GMDev
@@ -281,11 +291,13 @@ Get devices in a specific network
 * **Parameters**:
 * * **networkId**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Accepts value from pipeline**: True
 * * * **Accepts value from pipeline by property name**: True
 * * * **Description**: Network ID of the device.
 * * **serial**: 
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Accepts value from pipeline**: True
 * * * **Accepts value from pipeline by property name**: True
 * * * **Description**: Serial number of the device.
@@ -306,6 +318,7 @@ Get devices in a specific network
 * * **Parameters**:
 * * * **serial**:
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Description**: Serial number of the device.
 
 * **Alias**: RestartMD
@@ -317,6 +330,7 @@ Get devices in a specific network
 * **Parameters**:
 * * **id**:
 * * * **Type**: String
+* * * **Mandatory**: True
 * * * **Accepts value from pileline**: True
 * * * **Description**: Network ID
 
