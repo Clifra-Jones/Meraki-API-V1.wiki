@@ -170,6 +170,7 @@ Filter logs for changes to the Miami network that occurred between 6/1/2020 and 
 
 * **Alias**: GMNetDevs
 
+** Get-MerakiNetworkEvents
 
 * **Description**: Get Meraki network events
 * **Parameters**:
