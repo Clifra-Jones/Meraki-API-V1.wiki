@@ -493,7 +493,7 @@ To get a list of networks not bound to a template use:
 * **Alias**: GMAppUpStat
 **Note** Parameters are optional. If omitted all MX uplinks for the organization will be returned.
 
-**Get-MerakiNetworkApplianceVpnStats
+**Get-MerakiNetworkApplianceVpnStats**
 * **Description**: Get site-to-site VPN Statistics for a Network
 * **Parameters**:
 * * **id**:
