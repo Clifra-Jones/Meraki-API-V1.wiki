@@ -493,6 +493,32 @@ To get a list of networks not bound to a template use:
 * **Alias**: GMAppUpStat
 **Note** Parameters are optional. If omitted all MX uplinks for the organization will be returned.
 
+**Get-MerakiNetworkApplianceVpnStats
+* **Description**: Get site-to-site VPN Statistics for a Network
+* **Parameters**:
+* * **id**:
+* * * **Type**: String
+* * * **Mandatory**: True
+* * * **Accepts value from pipeline**: True
+* * * **Accepts value from pipeline by property name**: True
+* * * **Description**: Network ID
+* * **perPage**: 
+* * * **Type**: Integer
+* * * **Mandatory**: False
+* * * **Default**: 100
+* * * **Description**: Number it items per page
+* * **timespan**:
+* * * **Type** Integer
+* * * **Default**: 5 (days)
+* * * **Description**: Time span to retrieve data in days (Default is 5 days)
+* * **Summarize**:
+* * * **Type**: Switch
+* * * **Mandatory**: False
+* * * **Description**: Summarize the in/out data for all Network peers.
+
+* **Alias**: GMAVpnStats
+
+
 ### Switches
 **Get-MerakiSwitchRoutingInterfaces**
 * **Description**: List layer 3 interfaces for a switch
