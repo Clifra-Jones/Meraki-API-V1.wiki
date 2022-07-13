@@ -1,7 +1,7 @@
 # Welcome to the Meraki-API-V1 wiki!
-# Alpha version do not use in production
 
 This module follows up on the Meraki-API V0 module adding new functionality incorporated in the new v1 API.
+We use this module in our company to manage 2 Meraki Organizations. While we have tested many for the function in this module I cannot attest that it is 100% bug free. Use any function that updates configurations with caution. If possible, test on a less critical network.
 
 **Contributor Note**: This module is now separated into multiple files/folders reflecting the change in the API. Files are organized based on Organization, Networks, Devices and Products. 
 
