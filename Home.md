@@ -401,7 +401,49 @@ To get a list of networks not bound to a template use:
 
 >Get-MerakiNetworks | Where-Object {$_.configTemplateID -eq $null}
 
+**Add-MerakiNetworkApplianceContentFilteringRules**
+* **Description**: This is a simpler way to update the filtering rules. With this function you do not have to pull the rules before updating.
+* **Parameters**:
+* * **id**:
+* * * **Type**: String
+* * * **Mandatory**: True
+* * * **Accepts value from pipeline**: True
+* * * **Accepts value from pipeline by property name**: True
+* * * **Description**: Network ID
 
+* * **allowedUrlPatterns**
+* * * **Type**: String[]
+* * * **Description**: An array of Url Patterns (a single string is allowed)
+
+* * **blockedUrlPatterns**
+* * * **Type**: String[]
+* * * **Description**: An array of Url Patterns (a single string is allowed)
+
+* **Alias**: AddMNetAppCFR
+**Examples**
+$Network | Add-MerakiNetworkApplianceContentFilteringRule -allowedUrlPatterns "xtz.com" -blockedUrlPatterns "badsite.com"
+
+**Remove-MerakiNetworkApplianceContentFilteringRules**
+* **Description**: This is a simpler way to update the filtering rules. With this function you do not have to pull the rules before updating.
+* **Parameters**:
+* * **id**:
+* * * **Type**: String
+* * * **Mandatory**: True
+* * * **Accepts value from pipeline**: True
+* * * **Accepts value from pipeline by property name**: True
+* * * **Description**: Network ID
+
+* * **allowedUrlPatterns**
+* * * **Type**: String[]
+* * * **Description**: An array of Url Patterns (a single string is allowed)
+
+* * **blockedUrlPatterns**
+* * * **Type**: String[]
+* * * **Description**: An array of Url Patterns (a single string is allowed)
+
+* **Alias**: RemoveMNetAppCFR
+**Examples**
+$Network | Remove-MerakiNetworkApplianceContentFilteringRule -allowedUrlPatterns "xtz.com" -blockedUrlPatterns "badsite.com"
 
 **Get-MerakiAppliancePorts**
 * **Description**: Get port configuration for a MX Device.
