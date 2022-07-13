@@ -84,13 +84,6 @@ We use this module in our company to manage 2 Meraki Organizations. While we hav
 
 * **Alias**: GMOrgAdmins
 
-**Get-MerakiOrganizationAdmins**
-* **Description**: Get Organization Administrators
-* **Parameters**
-* * **OrgID**: 
-* * * **Type**: String
-* * * **Description**: Organization Id. If omitted, then pulled from config file.
-
 **Get-MerakiOrganizationConfigurationChanges**
 * **Description**: Get Change log entries.
 * **Parameters**:
