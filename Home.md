@@ -420,7 +420,9 @@ To get a list of networks not bound to a template use:
 * * * **Description**: An array of Url Patterns (a single string is allowed)
 
 * **Alias**: AddMNetAppCFR
+
 **Examples**
+
 $Network | Add-MerakiNetworkApplianceContentFilteringRule -allowedUrlPatterns "xtz.com" -blockedUrlPatterns "badsite.com"
 
 **Remove-MerakiNetworkApplianceContentFilteringRules**
@@ -442,7 +444,9 @@ $Network | Add-MerakiNetworkApplianceContentFilteringRule -allowedUrlPatterns "x
 * * * **Description**: An array of Url Patterns (a single string is allowed)
 
 * **Alias**: RemoveMNetAppCFR
+
 **Examples**
+
 $Network | Remove-MerakiNetworkApplianceContentFilteringRule -allowedUrlPatterns "xtz.com" -blockedUrlPatterns "badsite.com"
 
 **Get-MerakiAppliancePorts**
