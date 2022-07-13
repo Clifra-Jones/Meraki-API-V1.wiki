@@ -61,7 +61,7 @@ We use this module in our company to manage 2 Meraki Organizations. While we hav
 * **Description**: Get configuration templates
 * **Parameters**:
 * * **OrgID**: 
-* * * **Type**: String=
+* * * **Type**: String
 * * * **Description**: Organization ID. If omitted will be read from config file.
 
 * **Alias**: GMOrgTemplates
