@@ -19,8 +19,22 @@ We use this module in our company to manage 2 Meraki Organizations. While we hav
 * * * **Description**: Meraki API Key 
 * * **OrgID**: 
 * * * **Type**: String
-* * * **Mandatory**: True
 * * * **Description**: Organizational ID
+* * **profileName**:
+* * * **Type**: String
+* * * **Description: Create a named profile using this name.
+* * **Usage**:
+Providing only the API Key will create named profiles for all the organization you have access to using the organization name are the profile name. This may not be the best approach as Organization names usually have multiple words separated by spaces. A better approach would be to create the default profile by providing the APIKey parameter and the OrgID parameter to create the default profile, then create named profile by providing the OrgID parameter and the profileName parameter with a more memorable profile name.
+
+You can provide the API Key with any combination of parameters, if you already have an existing configuration file and provide a different API key you will be prompted to overwrite the existing configuration file.
+
+
+**Set-MerakiProfile**
+* **Description**: Set the default profile to the named profile.
+* **Parameters**:
+* * **profileName**:
+* * * **Type**: String
+* * * **Description**: Name of the profile to use.
 
 **Get-MerakiOrganizations**
 * **Description**: Retrieve the Organization information the user has access to.
